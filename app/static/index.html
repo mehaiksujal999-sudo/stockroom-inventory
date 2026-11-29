@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#173f32" />
+    <title>Overview · Stockroom</title>
+    <link rel="icon" href="/static/assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script type="module" src="/static/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <aside id="sidebar" aria-label="Workspace sidebar">
+        <a class="brand" href="#overview"
+          ><img src="/static/assets/mark.svg" alt="" />Stockroom<span
+            >.</span
+          ></a
+        >
+        <div class="nav-label">Workspace</div>
+        <nav id="nav" aria-label="Main navigation"></nav>
+        <div class="side-bottom">
+          <a class="docs-link" href="/docs" target="_blank" rel="noopener"
+            ><i data-icon="code"></i> API documentation
+            <i data-icon="external"></i
+          ></a>
+          <div class="workspace">
+            <span class="workspace-icon"><i data-icon="store"></i></span>
+            <div>
+              <strong>Inventory workspace</strong
+              ><small>Stock operations</small>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <div id="scrim" hidden></div>
+      <div class="work">
+        <header class="topbar">
+          <button
+            class="icon-btn mobile-menu"
+            id="menu"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="sidebar"
+          >
+            <i data-icon="menu"></i>
+          </button>
+          <div class="crumb">
+            Workspace <i data-icon="right"></i>
+            <strong id="crumb">Overview</strong>
+          </div>
+          <span class="top-date"
+            ><i data-icon="calendar"></i><time id="today"></time
+          ></span>
+          <span class="connection" id="connection" role="status"
+            ><b></b>Connecting</span
+          >
+        </header>
+        <main id="main" tabindex="-1">
+          <p class="empty">Loading your inventory…</p>
+        </main>
+      </div>
+    </div>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <div id="dialog-body"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>Enable JavaScript to use the Stockroom dashboard.</noscript>
+  </body>
+</html>
